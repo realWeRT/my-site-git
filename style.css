@@ -1,6 +1,6 @@
 body {
     font-family: system-ui, sans-serif;
-    background: #f4f9ff;
+    background: linear-gradient(145deg, #a888ee, #260a56);
     display: flex;
     justify-content: center;
     align-items: center;
